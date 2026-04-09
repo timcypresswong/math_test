@@ -139,7 +139,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "首次设置需要做的事情.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -149,7 +148,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "首次设置需要做的事情 的反向链接列表"
+              "title": "反向链接"
             }
           },
           {
@@ -158,12 +157,11 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "首次设置需要做的事情.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "首次设置需要做的事情 的出链列表"
+              "title": "出链"
             }
           },
           {
@@ -201,13 +199,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "首次设置需要做的事情.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "首次设置需要做的事情 的大纲"
+              "title": "大纲"
             }
           }
         ]
@@ -228,11 +225,11 @@
       "bases:新建数据库": false
     }
   },
-  "active": "e7cae8254da21836",
+  "active": "03c1873f04688655",
   "lastOpenFiles": [
+    "首次设置需要做的事情.md",
     "README.md",
     "新建文本文档.txt",
-    "首次设置需要做的事情.md",
     "同步操作.md",
     "Git CheatSheet.md",
     "欢迎.md"
